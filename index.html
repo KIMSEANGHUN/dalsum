@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>달숨 숲친구들 설치</title>
-<meta name="description" content="달숨에서 토끼를 만나 친구가 되는 카메라 놀이 앱">
+<meta name="description" content="달숨에서 숲속 동물 136종을 만나 친구가 되는 카메라 놀이 앱">
 <meta property="og:title" content="달숨 숲친구들">
-<meta property="og:description" content="달숨에서 토끼를 만나 친구가 되는 카메라 놀이 앱">
+<meta property="og:description" content="달숨에서 숲속 동물 136종을 만나 친구가 되는 카메라 놀이 앱">
 <meta name="theme-color" content="#bfe6f2">
 <link rel="icon" href="icon.png">
 <style>
@@ -18,7 +18,7 @@
   .scene { background: linear-gradient(#bfe6f2 0 38%, #8cc37a 38%, var(--grass) 100%); text-align: center; padding: calc(28px + env(safe-area-inset-top)) 20px 0; }
   h1 { font-size: clamp(34px, 10vw, 46px); font-weight: 800; letter-spacing: -.02em; line-height: 1.15; color: #234d34; }
   .scene p { font-size: 18px; margin-top: 8px; color: #234d34; }
-  .scene img { display: block; width: min(250px, 62vw); height: auto; margin: 18px auto 0; }
+  .scene img { display: block; width: min(440px, 94vw); height: auto; margin: 6px auto 0; }
   main { max-width: 560px; margin: 0 auto; padding: 0 20px calc(48px + env(safe-area-inset-bottom)); }
   .get { margin-top: -26px; position: relative; }
   .button { display: block; width: 100%; padding: 19px 20px; border-radius: 24px; background: var(--orange); color: #fff; font-size: 23px; font-weight: 800; text-align: center; text-decoration: none; box-shadow: 0 5px 0 #8f430a; }
@@ -45,17 +45,17 @@
 <body>
 <header class="scene">
   <h1>달숨 숲친구들</h1>
-  <p>숲에서 만난 토끼와 친구가 되어요</p>
-  <img src="rabbit.png" width="512" height="512" alt="앉아서 이쪽을 바라보는 갈색 토끼">
+  <p>숲에서 만난 동물 136종과 친구가 되어요</p>
+  <img src="friends.png" width="1080" height="640" alt="멧토끼, 여우, 고슴도치, 다람쥐, 수달과 청룡이 모여 있는 그림">
 </header>
 <main>
   <section class="get">
-    <a id="download" class="button" href="dalsum-0.2.0.apk" download>앱 받기</a>
+    <a id="download" class="button" href="dalsum-0.4.0.apk" download>앱 받기</a>
     <div id="kakao" class="notice" hidden>카카오톡 안에서는 앱을 받을 수 없어요.
       <a class="button" id="openBrowser" href="#">인터넷 앱으로 열기</a></div>
     <div id="iphone" class="notice" hidden>아이폰용은 아직 준비 중이에요. 지금은 안드로이드 폰에서만 설치할 수 있어요.</div>
     <div id="computer" class="notice" hidden>안드로이드 휴대폰에서 이 페이지를 열어 주세요.</div>
-    <p class="version">안드로이드 시험판 0.2.0, 47MB</p>
+    <p class="version">안드로이드 시험판 0.4.0, 79MB</p>
   </section>
 
   <section id="steps">
@@ -64,7 +64,7 @@
       <li><div><b>앱 받기를 눌러요</b><span>“유해할 수 있는 파일” 안내가 나오면, 이 페이지에서 받은 파일이 맞는지 보고 계속 받아요.</span></div></li>
       <li><div><b>받은 파일을 열어요</b><span>“출처를 알 수 없는 앱” 안내가 나오면 <strong>설정</strong>을 눌러 지금 쓰는 인터넷 앱만 허용해요.</span></div></li>
       <li><div><b>설치를 눌러요</b><span>홈 화면이나 앱 목록에서 토끼 아이콘을 찾아 열어요.</span></div></li>
-      <li><div><b>카메라를 허용해요</b><span>카메라로 바닥을 비추면 토끼가 나타나요.</span></div></li>
+      <li><div><b>카메라를 허용해요</b><span>카메라로 바닥을 비추면 숲친구가 나타나요.</span></div></li>
     </ol>
 
     <h2>설치가 안 될 때</h2>
@@ -76,13 +76,19 @@
       </div>
     </details>
     <details>
+      <summary>먼저 받은 앱에 새 버전을 올리고 싶어요</summary>
+      <div>
+        <p>앱을 지우지 말고 그대로 받아서 설치하면 돼요. 이미 만난 친구들은 그대로 남아 있어요.</p>
+      </div>
+    </details>
+    <details>
       <summary>0.1.0 시험판을 이미 설치했어요</summary>
       <div>
         <p>새 버전이 그 위에 설치되지 않아요. 휴대폰에서 <strong>달숨 숲친구들</strong>을 지운 다음 다시 설치해 주세요. 0.1.0에서 만난 토끼는 함께 사라져요.</p>
       </div>
     </details>
     <details>
-      <summary>바닥을 비춰도 토끼가 안 나와요</summary>
+      <summary>바닥을 비춰도 동물이 안 나와요</summary>
       <div>
         <p>밝은 곳에서 무늬가 있는 바닥을 천천히 비춰 주세요. 새하얗거나 반짝이는 바닥은 알아보기 어려워요.</p>
         <p>바닥 인식을 지원하지 않는 폰에서는 카메라 대신 그림 숲에서 놀 수 있어요.</p>
@@ -91,13 +97,13 @@
     <details>
       <summary>카메라에 찍힌 모습은 어디로 가나요?</summary>
       <div>
-        <p>이 앱은 카메라 화면을 저장하거나 보내지 않아요. 바닥을 찾는 데만 써요. 잡은 토끼는 이 휴대폰에만 저장되고, 앱을 지우면 함께 사라져요.</p>
+        <p>이 앱은 카메라 화면을 저장하거나 보내지 않아요. 바닥을 찾는 데만 써요. 만난 친구들은 이 휴대폰에만 저장되고, 앱을 지우면 함께 사라져요.</p>
         <p>바닥 인식에는 Google LLC가 제공하는 AR용 Google Play 서비스(ARCore)를 쓰며, <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>이 적용돼요.</p>
       </div>
     </details>
     <details>
       <summary>받은 파일 확인하기</summary>
-      <div><p>SHA-256</p><p><code>eed6d00955b7bb5a9d6c26a52dec70d2a4e75feedf5be16181fb22ebf005e2de</code></p></div>
+      <div><p>SHA-256</p><p><code>ef2b8f346564edc4759f8b38839d4d01cc517334ca3291e36551d8d1f4e43f50</code></p></div>
     </details>
   </section>
 </main>
