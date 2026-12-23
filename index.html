@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>달숨 숲친구들 설치</title>
+<meta name="description" content="달숨에서 토끼를 만나 친구가 되는 카메라 놀이 앱">
+<meta property="og:title" content="달숨 숲친구들">
+<meta property="og:description" content="달숨에서 토끼를 만나 친구가 되는 카메라 놀이 앱">
+<meta name="theme-color" content="#bfe6f2">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --ink: #3b3a36; --muted: #69655b; --cream: #fff8e7; --leaf: #35754a; --orange: #c25f12; --grass: #b4d98a; }
+  * { box-sizing: border-box; margin: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { font-family: system-ui, -apple-system, "Noto Sans KR", "Malgun Gothic", sans-serif; color: var(--ink); background: var(--cream); line-height: 1.55; word-break: keep-all; }
+  a { color: var(--leaf); }
+  .scene { background: linear-gradient(#bfe6f2 0 38%, #8cc37a 38%, var(--grass) 100%); text-align: center; padding: calc(28px + env(safe-area-inset-top)) 20px 0; }
+  h1 { font-size: clamp(34px, 10vw, 46px); font-weight: 800; letter-spacing: -.02em; line-height: 1.15; color: #234d34; }
+  .scene p { font-size: 18px; margin-top: 8px; color: #234d34; }
+  .scene img { display: block; width: min(250px, 62vw); height: auto; margin: 18px auto 0; }
+  main { max-width: 560px; margin: 0 auto; padding: 0 20px calc(48px + env(safe-area-inset-bottom)); }
+  .get { margin-top: -26px; position: relative; }
+  .button { display: block; width: 100%; padding: 19px 20px; border-radius: 24px; background: var(--orange); color: #fff; font-size: 23px; font-weight: 800; text-align: center; text-decoration: none; box-shadow: 0 5px 0 #8f430a; }
+  .button:active { transform: translateY(4px); box-shadow: 0 1px 0 #8f430a; }
+  .button:focus-visible, summary:focus-visible, a:focus-visible { outline: 3px solid #1d5fa8; outline-offset: 3px; }
+  .version { text-align: center; color: var(--muted); font-size: 15px; margin-top: 16px; }
+  .notice { background: #fff; border-radius: 20px; padding: 20px; margin-top: 0; font-size: 18px; }
+  .notice .button { margin-top: 16px; font-size: 19px; }
+  h2 { font-size: 24px; font-weight: 800; margin: 38px 0 6px; }
+  ol { list-style: none; padding: 0; counter-reset: step; }
+  ol li { counter-increment: step; display: grid; grid-template-columns: 44px 1fr; gap: 14px; padding: 16px 0; border-bottom: 1px solid #eadfc6; font-size: 18px; }
+  ol li:last-child { border-bottom: 0; }
+  ol li::before { content: counter(step); width: 44px; height: 44px; border-radius: 50%; background: var(--leaf); color: #fff; font-weight: 800; font-size: 21px; display: grid; place-items: center; }
+  ol b { display: block; font-size: 19px; }
+  ol span { color: var(--muted); font-size: 16px; }
+  details { background: #fff; border-radius: 18px; margin-top: 12px; }
+  summary { padding: 17px 20px; font-size: 18px; font-weight: 700; cursor: pointer; }
+  details div { padding: 0 20px 18px; font-size: 16px; }
+  details p + p { margin-top: 10px; }
+  code { font-size: 12px; overflow-wrap: anywhere; word-break: break-all; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<header class="scene">
+  <h1>달숨 숲친구들</h1>
+  <p>숲에서 만난 토끼와 친구가 되어요</p>
+  <img src="rabbit.png" width="512" height="512" alt="앉아서 이쪽을 바라보는 갈색 토끼">
+</header>
+<main>
+  <section class="get">
+    <a id="download" class="button" href="dalsum-0.1.0.apk" download>앱 받기</a>
+    <div id="kakao" class="notice" hidden>카카오톡 안에서는 앱을 받을 수 없어요.
+      <a class="button" id="openBrowser" href="#">인터넷 앱으로 열기</a></div>
+    <div id="iphone" class="notice" hidden>아이폰용은 아직 준비 중이에요. 지금은 안드로이드 폰에서만 설치할 수 있어요.</div>
+    <div id="computer" class="notice" hidden>안드로이드 휴대폰에서 이 페이지를 열어 주세요.</div>
+    <p class="version">안드로이드 시험판 0.1.0, 41MB</p>
+  </section>
+
+  <section id="steps">
+    <h2>설치하는 방법</h2>
+    <ol>
+      <li><div><b>앱 받기를 눌러요</b><span>“유해할 수 있는 파일” 안내가 나오면, 이 페이지에서 받은 파일이 맞는지 보고 계속 받아요.</span></div></li>
+      <li><div><b>받은 파일을 열어요</b><span>“출처를 알 수 없는 앱” 안내가 나오면 <strong>설정</strong>을 눌러 지금 쓰는 인터넷 앱만 허용해요.</span></div></li>
+      <li><div><b>설치를 눌러요</b><span>홈 화면이나 앱 목록에서 토끼 아이콘을 찾아 열어요.</span></div></li>
+      <li><div><b>카메라를 허용해요</b><span>카메라로 바닥을 비추면 토끼가 나타나요.</span></div></li>
+    </ol>
+
+    <h2>설치가 안 될 때</h2>
+    <details>
+      <summary>갤럭시에서 설치가 막혀요</summary>
+      <div>
+        <p>설정의 <strong>보안 및 개인정보 보호</strong>에 있는 <strong>보안 위험 자동 차단</strong>이 켜져 있으면 설치할 수 없어요. 잠시 끄고 설치한 다음, <strong>꼭 다시 켜 주세요.</strong></p>
+        <p><a href="https://www.samsungsvc.co.kr/solution/1711930">삼성전자서비스 안내 보기</a></p>
+      </div>
+    </details>
+    <details>
+      <summary>바닥을 비춰도 토끼가 안 나와요</summary>
+      <div>
+        <p>밝은 곳에서 무늬가 있는 바닥을 천천히 비춰 주세요. 새하얗거나 반짝이는 바닥은 알아보기 어려워요.</p>
+        <p>바닥 인식을 지원하지 않는 폰에서는 카메라 대신 그림 숲에서 놀 수 있어요.</p>
+      </div>
+    </details>
+    <details>
+      <summary>카메라에 찍힌 모습은 어디로 가나요?</summary>
+      <div>
+        <p>이 앱은 카메라 화면을 저장하거나 보내지 않아요. 바닥을 찾는 데만 써요. 잡은 토끼는 이 휴대폰에만 저장되고, 앱을 지우면 함께 사라져요.</p>
+        <p>바닥 인식에는 Google LLC가 제공하는 AR용 Google Play 서비스(ARCore)를 쓰며, <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>이 적용돼요.</p>
+      </div>
+    </details>
+    <details>
+      <summary>받은 파일 확인하기</summary>
+      <div><p>SHA-256</p><p><code>a37b508785e6716c8bb4c311eaff8cf2006c2363a12d1ba901d6f411db2dea72</code></p></div>
+    </details>
+  </section>
+</main>
+<script>
+  const agent = navigator.userAgent;
+  const show = id => { document.getElementById(id).hidden = false; };
+  const android = /Android/i.test(agent);
+  const iphone = /iPhone|iPad|iPod/i.test(agent) || (/Macintosh/.test(agent) && navigator.maxTouchPoints > 1);
+  if (iphone) { show('iphone'); document.getElementById('download').hidden = true; document.getElementById('steps').hidden = true; }
+  else if (android && /KAKAOTALK/i.test(agent)) {
+    show('kakao');
+    document.getElementById('download').hidden = true;
+    const here = location.host + location.pathname + location.search;
+    document.getElementById('openBrowser').href = `intent://${here}#Intent;scheme=${location.protocol.replace(':', '')};action=android.intent.action.VIEW;end`;
+  }
+  else if (!android) { show('computer'); document.getElementById('download').hidden = true; }
+</script>
+</body>
+</html>
+
